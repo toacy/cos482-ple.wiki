@@ -1,9 +1,5 @@
 # Proposta
-
-
-XXX
-
+xxxxx
 
 # Funcionalidades
-
-YYY
+xxxxx

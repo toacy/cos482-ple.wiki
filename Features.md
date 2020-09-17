@@ -1,5 +1,5 @@
-# Proposta
+## Proposta
 xxxxx
 
-# Funcionalidades
+## Funcionalidades
 xxxxx

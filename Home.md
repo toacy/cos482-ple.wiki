@@ -1,1 +1,1 @@
-Welcome to the cos842-ple wiki!
+Welcome to the cos482-ple wiki!

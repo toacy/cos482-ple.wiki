@@ -1,5 +1,5 @@
 ## Proposta
-xxxxx
+xxxxx blala
 
 ## Funcionalidades
 xxxxx

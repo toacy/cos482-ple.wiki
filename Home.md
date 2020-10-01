@@ -4,4 +4,6 @@ Esta wiki contem os documentos utilizados para a construção do Sistema Vida Ac
 
 * [Lista de Features](Features)
 
+* [Personas](Personas)
+
 * [Documento de Visão](DocVisao)

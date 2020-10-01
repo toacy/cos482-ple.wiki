@@ -23,3 +23,9 @@ A proposta do Sistema AcademicLife é oferecer ao aluno um sistema unificado que
 **Acompanhamento de requerimentos:** Permite que o usuário acompanhe o estado dos requerimentos que ele tenha iniciado através da abertura de requerimentos.
 
 **Dúvidas frequentes:** Disponibiliza ao usuário um conjunto de respostas a possíveis dúvidas quanto ao funcionamento do Sistema AcademicLife e quanto a procedimentos de cunho universitário. Inclui por exemplo instruções para a inscrição/trancamento em disciplinas, para cada tipo de processo que pode ser aberto, assim como qual o procedimento necessário para realizar o trabalho de graduação.
+
+**Comunicados:** O sistema consolida para o usuário todos os comunicados oficiais destinados ao seu curso ou à toda a Universidade. Exemplos: Calendário acadêmico, divulgação de vagas de IC/Extensão/Estágio/Monitoria, editais de auxílio, etc.
+
+**Links úteis:** O sistema exibe ao usuário uma lista de links úteis, que redirecionam para páginas da universidade.
+
+**Fale conosco:** O sistema possui uma interface para usuários entrarem em contato com a equipe responsável, seja para relatar bugs/instabilidades ou para tirar dúvidas e sugerir novas funcionalidades. 

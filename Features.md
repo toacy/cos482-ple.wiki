@@ -2,7 +2,7 @@
 A proposta do Sistema AcademicLife é oferecer ao aluno um sistema unificado que permita tratar da emissão e autenticação de documentos, da abertura e acompanhamento de processos, assim como de lidar com todos os aspectos referentes ao processo de inscrição em disciplinas. Além disso, ele também oferece ao aluno informações referentes à seu curso, incluindo quais disciplinas devem ser cursadas em determinados períodos, quais os procedimento para registrar atividades como estágios/ICs, e qual o procedimento necessário para se realizar o projeto de graduação.
 
 ## Funcionalidades
-Inscrição em disciplinas: Permite que o usuário faça requisito de inscrição em uma ou mais disciplinas durante os períodos de inscrição e alteração. Durante esses períodos, é possível pesquisar pelo sistema quais as disciplinas disponíveis, assim como seus horários e salas de aula. O sistema também destaca quais as disciplinas recomendadas para o aluno, levando em consideração seu curso e período.
+**Inscrição em disciplinas:** Permite que o usuário faça requisito de inscrição em uma ou mais disciplinas durante os períodos de inscrição e alteração. Durante esses períodos, é possível pesquisar pelo sistema quais as disciplinas disponíveis, assim como seus horários e salas de aula. O sistema também destaca quais as disciplinas recomendadas para o aluno, levando em consideração seu curso e período.
 
 **Trancamento de disciplinas:** Permite que o usuário tranque uma ou mais disciplinas durante o período de alteração. Disciplinas trancadas podem ser destrancadas durante o período de alteração.
 

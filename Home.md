@@ -9,3 +9,5 @@ Esta wiki contem os documentos utilizados para a construção do Sistema Vida Ac
 * [Documento de Visão](DocVisao)
 
 * [RoadMap](RoadMap)
+
+* [UseCase](UseCase)

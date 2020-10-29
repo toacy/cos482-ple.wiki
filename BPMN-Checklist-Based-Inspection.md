@@ -87,7 +87,6 @@ abstraction and another model describing the same process in a higher level of
 abstraction?
 
 ### Data objects verification group.
-Description
 - [ ] Are all data objects in the model part of the business process? Are they clearly described
 without unnecessary/redundant information?
 - [ ] Is there any missing data object in the model?

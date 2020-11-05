@@ -76,7 +76,18 @@ A atividade "Faz as alterações desejadas", além de poder ter uma descrição 
 
 "Taking into account all combinations of events and gates presented in the model, can we ensure that all possible scenarios of the process execution are correct?"
 
-O processo considera que todos os eventos serão executada corretamente, não levando em consideração erros durante sua execuçao. Por exemplo, ele não considera uma falha ao sistema tentar atualizar as informações do usuário.
+O processo considera que todos os eventos serão executada corretamente, não levando em consideração erros durante sua execução. Por exemplo, ele não indica o que deve ser feito ao ocorrer uma falha quando o sistema atualizar as informações do usuário.
 
 == Inscrição em Disciplinas
+"Is there any missing data object in the model?"
+
+O CRID gerado pelo sistema não está explicitado como "data object" no modelo.
+
+"Are there concurrent activities also represented as non-concurrent ones in the model?"
+
+As atividades executadas após a confirmação dos pedidos de inscrição podem ser executadas concorrentemente, característica não explicitada no modelo com indicação de execução paralela.
+
 == Emissão de Documentos
+"Is there any missing data object in the model?"
+
+Os documentos requisitados pelo aluno não estão explicitados como "data objects" no modelo.

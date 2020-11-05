@@ -67,3 +67,16 @@ O caso de uso não apresenta uma breve descrição de seus objetivos.
     return axios.get(`${API_URL}/discentes/${studentId}`) // Line 15, Pos 9
 #15 Expected ';' and instead saw '}'.
     } // Line 16, Pos 5
+
+= Checklist de BPMN
+== Alterar Dados Pessoais
+"Does any activity in the model represent, indeed, a process event?"
+
+A atividade "Faz as alterações desejadas", além de poder ter uma descrição mais clara, engloba uma série de atividades que poderiam constituir seu próprio processo.
+
+"Taking into account all combinations of events and gates presented in the model, can we ensure that all possible scenarios of the process execution are correct?"
+
+O processo considera que todos os eventos serão executada corretamente, não levando em consideração erros durante sua execuçao. Por exemplo, ele não considera uma falha ao sistema tentar atualizar as informações do usuário.
+
+== Inscrição em Disciplinas
+== Emissão de Documentos

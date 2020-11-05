@@ -5,6 +5,10 @@
 
 O caso de uso não apresenta uma breve descrição de seus objetivos.
 
+"Are the pre-conditions specified?"
+
+As pré-condições do sistema não foram especificadas.
+
 == Alteração de Dados Pessoais
 "Is the use-case name meaningful and unambiguous?"
 
@@ -14,10 +18,18 @@ O nome do caso de uso não segue o formato verbo + frase nominal
 
 O caso de uso não apresenta uma breve descrição de seus objetivos.
 
+"Are the pre-conditions specified?"
+
+As pré-condições do sistema não foram especificadas.
+
 == Cadastrar Usuário
 "Does the brief description clearly describe the primary goal of the use case?"
 
 O caso de uso não apresenta uma breve descrição de seus objetivos.
+
+"Are the pre-conditions specified?"
+
+As pré-condições do sistema não foram especificadas.
 
 # Checklist de Front-end
 ## App.js

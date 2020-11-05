@@ -1,12 +1,23 @@
 = Checklist de Casos de Uso
 
-== Inscrição em Discplinas
+== Inscrição em Disciplinas
 "Does the brief description clearly describe the primary goal of the use case?"
 
 O caso de uso não apresenta uma breve descrição de seus objetivos.
 
+== Alteração de Dados Pessoais
+"Is the use-case name meaningful and unambiguous?"
 
+O nome do caso de uso não segue o formato verbo + frase nominal
 
+"Does the brief description clearly describe the primary goal of the use case?"
+
+O caso de uso não apresenta uma breve descrição de seus objetivos.
+
+== Cadastrar Usuário
+"Does the brief description clearly describe the primary goal of the use case?"
+
+O caso de uso não apresenta uma breve descrição de seus objetivos.
 
 # Checklist de Front-end
 ## App.js

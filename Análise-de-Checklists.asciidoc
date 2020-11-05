@@ -1,0 +1,58 @@
+= Checklist de Casos de Uso
+
+== Inscrição em Discplinas
+"Does the brief description clearly describe the primary goal of the use case?"
+
+O caso de uso não apresenta uma breve descrição de seus objetivos.
+
+
+
+
+# Checklist de Front-end
+## App.js
+ #1 Expected '/' and instead saw ''.
+    <input type="text" name="email" onChange={(event) => setEmail(event.target.value)} /> // Line 36, Pos 99
+
+## index.js
+ #1 Wrap this regexp in parens to avoid confusion.
+    {window.location.pathname === "/" ? <></> : <Header />} // Line 11, Pos 44
+ #2 Expected '\' before ' '.
+    {window.location.pathname === "/" ? <></> : <Header />} // Line 11, Pos 47
+ #3 Expected '\' before ' '.
+    {window.location.pathname === "/" ? <></> : <Header />} // Line 11, Pos 49
+ #4 Expected '\' before ' '.
+    {window.location.pathname === "/" ? <></> : <Header />} // Line 11, Pos 57
+ #5 Expected '/' and instead saw ''.
+    <Router>{routes}</Router> // Line 13, Pos 31
+
+## sistemaAcademicoApi.js
+ #1 Expected ';' and instead saw 'export'.
+    const API_URL = "http://localhost:8080" // Line 3, Pos 40
+ #2 Expected ';' and instead saw 'SistemaAcademicoAPI'.
+    export default class SistemaAcademicoAPI { // Line 5, Pos 21
+ #3 Expected ';' and instead saw '{'.
+    export default class SistemaAcademicoAPI { // Line 5, Pos 41
+ #4 Naked block.
+    export default class SistemaAcademicoAPI { // Line 5, Pos 42
+ #5 Expected ';' and instead saw 'login'.
+    static login(email, password) { // Line 7, Pos 11
+ #6 Expected ';' and instead saw '{'.
+    static login(email, password) { // Line 7, Pos 34
+ #7 Naked block.
+    static login(email, password) { // Line 7, Pos 35
+ #8 Unexpected 'return' at top level.
+    return axios.post(`${API_URL}/authenticate`, { // Line 8, Pos 9
+ #9 Unexpected trailing space.
+    email, password  // Line 9, Pos 28
+#10 Unreachable 'static'.
+    static studentDetails(studentId) { // Line 14, Pos 5
+#11 Expected ';' and instead saw 'studentDetails'.
+    static studentDetails(studentId) { // Line 14, Pos 11
+#12 Expected ';' and instead saw '{'.
+    static studentDetails(studentId) { // Line 14, Pos 37
+#13 Naked block.
+    static studentDetails(studentId) { // Line 14, Pos 38
+#14 Unexpected 'return' at top level.
+    return axios.get(`${API_URL}/discentes/${studentId}`) // Line 15, Pos 9
+#15 Expected ';' and instead saw '}'.
+    } // Line 16, Pos 5

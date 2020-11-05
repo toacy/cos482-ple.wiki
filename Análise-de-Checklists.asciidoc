@@ -76,7 +76,7 @@ A atividade "Faz as alterações desejadas", além de poder ter uma descrição 
 
 "Taking into account all combinations of events and gates presented in the model, can we ensure that all possible scenarios of the process execution are correct?"
 
-O processo considera que todos os eventos serão executada corretamente, não levando em consideração erros durante sua execução. Por exemplo, ele não indica o que deve ser feito ao ocorrer uma falha quando o sistema atualizar as informações do usuário.
+O modelo considera que todos os eventos serão executada corretamente, não levando em consideração erros durante a execução.
 
 == Inscrição em Disciplinas
 "Is there any missing data object in the model?"
@@ -87,7 +87,23 @@ O CRID gerado pelo sistema não está explicitado como "data object" no modelo.
 
 As atividades executadas após a confirmação dos pedidos de inscrição podem ser executadas concorrentemente, característica não explicitada no modelo com indicação de execução paralela.
 
+"Are all technology for sending-receiving messages correctly described in the model events?"
+
+Nos eventos "Indica falha nos requisitos" e "Indica falta de vagas", não fica claro como essas mensagens serão enviadas, nem qual o destinatário.
+
+"Taking into account all combinations of events and gates presented in the model, can we ensure that all possible scenarios of the process execution are correct?"
+
+O modelo considera que todos os eventos serão executada corretamente, não levando em consideração erros durante a execução.
+
 == Emissão de Documentos
 "Is there any missing data object in the model?"
 
 Os documentos requisitados pelo aluno não estão explicitados como "data objects" no modelo.
+
+"Are all events in the model associated with a suitable event type?"
+
+O evento "Dispara um email para o usuário com o documento solicitado" deveria ser do tipo Send Task.
+
+"Taking into account all combinations of events and gates presented in the model, can we ensure that all possible scenarios of the process execution are correct?"
+
+O modelo considera que todos os eventos serão executada corretamente, não levando em consideração erros durante a execução.

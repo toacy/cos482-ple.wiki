@@ -4,6 +4,10 @@ Descrição: Verifica se a implementação do login para um usuário cadastrado 
 1. Credenciais inválidas devem retornar uma mensagem de erro ao usuário.
 2. Credenciais válidas devem permitir que o usuário cujas credenciais foram utilizadas seja logado no sistema.
 
+Valores utilizados:
+1. Login de usuário inválido: Usuário: teste; Senha: teste
+2. Login de usuário válido: Usuário: lucaschagas@poli.ufrj.br; Senha: cos482
+
 Resultado:
 1. Credenciais inválidas retornam uma mensagem de erro corretamente. (Passou)
 2. Independente das credenciais utilizadas, o usuário logado é o primeiro usuário cadastrado no sistema. (Falhou)
@@ -16,6 +20,16 @@ O primeiro usuário cadastrado no sitema aparenta ser logado automaticamente, de
 Descrição: Permite que um usuário cadastrado modifique seus dados no sistema. Desse modo:
 1. O usuário consegue acessar a página de alteração de dados pessoais.
 2. O usuáro consegue editar com sucesso os dados presentes na página.
+
+Valores utilizados:
+1. ANO DE NASCIMENTO: 2000; Teste
+2. CURSO: Eng. de Produção; Teste
+3. DIA DE NASCIMENTO: 01; 5000; Teste
+4. EMAIL: teste@poli.ufrj.br; Teste
+5. MES DE NASCIMENTO: Junho; Teste
+6. NOME: aaaaaaaaaaaaaa; Teste
+7. PRIORIDADE: 100; Teste
+8. SOBRENOME: bbbbbbbbbbb; Teste
 
 Resultado:
 1. O acesso à página de alteração de dados pessoais ocorre corretamente. (Passou)
@@ -64,6 +78,10 @@ Esse método de adição requer que a base de dados seja reiniciada toda vez que
 Descrição:
 
 Ao tentar acessar uma página não existente, retorna ao usuário uma mensagem indicando o que ocorreu.
+
+Valores utilizados:
+1. Acesso à página não existente: http://localhost:3000/teste
+2. Acesso à página não existente: http://localhost:3000/asdasfasf
 
 Resultado:
 

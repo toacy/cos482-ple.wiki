@@ -22,14 +22,54 @@ Observações:
 O usuário também é capaz de alterar sua prioridade na inscrição de disciplinas, algo que deveria ser determinado automaticamente pela sistema. Também não há qualquer tipo de controle sobre o que o usuário define nos campos modificados; ele pode preencher o campo de Curso com cursos não-existentes, e alterar os campos referentes à sua data de nascimento (dia, mês e ano) com valores não-numéricos.
 
 ## Teste de Funcionalidade (Dúvidas Frequentes)
-Descrição: Permite que um usuário cadastrado acesse a página de dúvidas frequentes. Desse modo:
-1. O usuário consegue acessar com sucesso a página de dúvidas frequentes.
+Descrição:
+
+Permite que um usuário cadastrado acesse com sucesso a página de dúvidas frequentes.
 
 Resultado:
-1. A página pode ser acessada a partir da página principal. (Passou)
+
+A página pode ser acessada a partir da página principal. (Passou)
 
 ## Teste de Funcionalidade (Cadastro de Usuário)
-Descrição: Permite que o administrador do sistema cadastre um novo usuário no sistema.
+Descrição:
+
+Permite que o administrador do sistema cadastre um novo usuário no sistema.
+
+Resultado:
+
+O administrador pode adicionar com sucesso um novo usuário modificando o arquivo 'populate_database.py' (Passou)
+
+Observação:
+
+Esse método de adição requer que a base de dados seja reiniciada toda vez que for adicionado um novo aluno.
 
 ## Teste de Funcionalidade (Cadastro de Disciplina)
-Descrição: Permite que o administrador do sistema cadastre uma nova disciplina no sistema.
+Descrição: 
+
+Permite que o administrador do sistema cadastre uma nova disciplina no sistema.
+
+Resultado:
+
+O administrador pode adicionar com sucesso uma nova disciplina modificando o arquivo 'populate_database.py' (Passou)
+
+Observação:
+
+Esse método de adição requer que a base de dados seja reiniciada toda vez que for adicionada uma nova disciplina.
+
+## Teste de Tolerância a Falhas (Acesso à Página Não-existente)
+Descrição:
+
+Ao tentar acessar uma página não existente, retorna ao usuário uma mensagem indicando o que ocorreu.
+
+Resultado:
+
+Retorna a mensagem "Em construção ..." independente da página acessada. (Falhou)
+
+## Teste de Tolerância a Falhas (Falha do Banco de Dados)
+Descrição: Modifica o comportamento do sistema caso o banco de dados esteja indisponível. Desse modo:
+1. Tentar fazer login no sistema retorna uma mensagem indicando que o sistema está offline.
+2. Caso o usuário já esteja logado, indica ao usuário que determinados serviços estão indisponíveis.
+
+Resultado:
+1. Tentar fazer login com uma falha no banco de dados retorna a mensagem "Credenciais inválidas". (Falhou)
+2. Caso o usuário já esteja logado, não há nenhuma indicação que o banco de dados não está funcionando corretamente. Páginas que requerem acesso ao banco de dados carregam parcialmente, não indicando ao usuário o motivo da falha. (Falhou)

@@ -8,6 +8,10 @@ Resultado:
 1. Credenciais inválidas retornam uma mensagem de erro corretamente. (Passou)
 2. Independente das credenciais utilizadas, o usuário logado é o primeiro usuário cadastrado no sistema. (Falhou)
 
+Observação:
+
+O primeiro usuário cadastrado no sitema aparenta ser logado automaticamente, de modo que o login pode ser ignorado utilizando-se um link direto para determinada página do sistema (por exemplo: http://localhost:3000/home)
+
 ## Teste de Funcionalidade (Alteração de Dados Pessoais)
 Descrição: Permite que um usuário cadastrado modifique seus dados no sistema. Desse modo:
 1. O usuário consegue acessar a página de alteração de dados pessoais.
